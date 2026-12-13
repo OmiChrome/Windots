@@ -1,0 +1,22 @@
+# *.bak
+*.zip
+*.7z
+*export*.json
+*backup*.zip
+
+# Caches and runtime state
+cache/
+watch_later/
+*.log
+*.mpcpl
+
+# Credentials and auth files
+auth.json
+hosts.yml
+*.token
+.env
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
